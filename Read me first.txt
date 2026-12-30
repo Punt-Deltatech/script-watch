@@ -1,0 +1,12 @@
+Script Watch for Roblox Studio: edit your Roblox game's scripts as files on your PC
+Not made by or affiliated with Roblox. Windows only.
+
+1. Double-click "Start Script Watch". Keep the black window open.
+2. In Roblox Studio, open your game. On the Plugins tab, click Script Watch.
+3. Press Start.
+
+Your scripts are in the Games folder, next to this file.
+If Studio was already open, close it and open it again first.
+Windows may warn about a downloaded file. Click "Run" (or "More info", "Run anyway")
+only if you got this zip from the official project page.
+To stop: press Stop in Studio, then close the black window.
